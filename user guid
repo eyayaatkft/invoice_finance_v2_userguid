@@ -1,0 +1,320 @@
+Here is a comprehensive, step-by-step User Guide for the {{ProductName}} invoice finance system, designed for Sellers and Buyers.
+
+***
+
+## 1. Quick Start (1-Page Guide)
+
+### For Sellers: Get Funded in 5 Steps
+
+1.  **Sign Up & Verify:** Create your account and verify your business with E-Trade using your TIN.
+2.  **Complete Your Profile:** Add your business details and connect your bank account for disbursements.
+3.  **Upload an Invoice:** Snap a photo or upload a PDF of a valid invoice from a creditworthy buyer.
+4.  **Get an Instant Offer:** Our AI will analyze the invoice and present a financing offer in seconds.
+5.  **Accept & Get Paid:** digitally sign the agreement. Funds are typically disbursed to your bank account within hours.
+
+**Success Checklist:**
+- [ ] Business registration documents ready
+- [ ] Valid Tax Identification Number (TIN)
+- [ ] Recent, unpaid invoice from a reliable buyer
+- [ ] Active business bank account
+- [ ] National ID for owner verification
+
+### For Buyers: Confirm & Pay in 3 Steps
+
+1.  **Create an Account:** Your supplier will invite you or you can sign up directly.
+2.  **Confirm Invoices:** Review and confirm invoices your suppliers submit for financing via email or the portal.
+3.  **Pay as Agreed:** On the due date, pay the financed amount directly to the platform's designated account as instructed.
+
+**Success Checklist:**
+- [ ] Company details and authorized signatory information
+- [ ] Understanding of your payment confirmation role
+- [ ] Knowledge of where to send payments for financed invoices
+
+---
+**Jump to Your Section:**
+*   **Sellers:** [Full Seller Journey](#5-seller-journey-step-by-step)
+*   **Buyers:** [Full Buyer Journey](#6-buyer-journey-step-by-step)
+*   **Need Help?** [Contact Support](#10-support--escalation)
+
+***
+
+## 2. Introduction
+
+### Who This Guide Is For
+This guide is for **Sellers** (business owners looking to get advance payments on their invoices) and **Buyers** (businesses that confirm those invoices and make payments) using the {{ProductName}} platform from {{CompanyName}}.
+
+### What This System Does
+{{ProductName}} is an AI-powered platform that helps Sellers unlock cash tied up in unpaid invoices. Sellers get paid faster, and Buyers can maintain strong supplier relationships by easily confirming invoices and adhering to their standard payment terms.
+
+### Supported Platforms & Requirements
+*   **Web Browser:** Latest versions of Chrome, Firefox, Safari, or Edge.
+*   **Mobile:** Fully responsive design for smartphones and tablets.
+*   **Internet:** A stable connection is required for uploading documents and signing agreements.
+*   **Documents:** You will need a smartphone or scanner to capture clear images of required documents.
+
+***
+
+## 3. Key Concepts & Definitions
+
+*   **Seller:** A business that sells goods/services and uses invoices to get paid.
+*   **Buyer:** A business that purchases from a Seller and is responsible for paying invoices.
+*   **Invoice Financing:** The process of a Seller receiving an advance payment on a submitted invoice before the Buyer pays it.
+*   **Advance Rate:** The percentage of the invoice value (e.g., 80%) that is paid out to the Seller upfront.
+*   **Financing Fee:** The cost paid by the Seller for the service, typically a percentage of the invoice value.
+*   **Disbursement:** The transfer of funds from {{ProductName}} to the Seller's bank account.
+*   **Repayment:** The Buyer's payment of the full invoice amount to {{ProductName}} on the original due date.
+*   **Settlement:** The process where, after repayment, any remaining balance (minus the fee) is sent to the Seller.
+
+```mermaid
+flowchart TD
+    A[Seller Uploads Invoice] --> B[AI Validates Invoice & Scores Risk]
+    B --> C[Buyer Confirms Invoice is Valid]
+    C --> D[Platform Offers Financing to Seller]
+    D --> E[Seller Accepts Offer & Signs Agreement]
+    E --> F[Funds Disbursed to Seller<br>Invoice Tokenized on Blockchain]
+    F --> G[Buyer Pays Invoice to<br>Platform Account on Due Date]
+    G --> H[Platform Settles Transaction<br>Seller Receives Balance minus Fee]
+```
+
+***
+
+## 4. Account Creation & Onboarding
+
+### For Everyone: Creating Your Account
+1.  Go to the {{ProductName}} website.
+2.  Click **"Sign Up"**.
+3.  Enter your email address and a strong password.
+4.  Check your email and click the verification link.
+5.  Log in and enable two-factor authentication (2FA) in your security settings for added protection.
+
+### For Sellers: KYC & Business Verification
+The onboarding process is fully automated using E-Trade and National ID verification.
+
+**Step-by-Step KYC:**
+1.  **Enter TIN:** You will be prompted to enter your business's Tax Identification Number (TIN).
+2.  **E-Trade Verification:** Our system will automatically validate your business details against the E-Trade database.
+3.  **Owner Verification:** You will be asked to verify your identity using the **Fayda** National ID system.
+4.  **Document Upload:** You may need to upload supporting documents like a trade license. Use your phone's camera.
+    > **Tip:** Ensure good lighting and place the document on a dark, non-reflective surface. Capture all four corners of the document.
+
+**Troubleshooting Onboarding Errors:**
+
+| Error Message | Likely Cause | How to Fix |
+| :--- | :--- | :--- |
+| "Business not found." | TIN was entered incorrectly or business is not registered in E-Trade. | 1. Double-check your TIN for typos. <br> 2. Ensure your business registration is active and up-to-date with the relevant authorities. |
+| "ID Verification Failed." | Photo was blurry, glare present, or details didn't match. | 1. Retake the photo in a well-lit area. <br> 2. Ensure the ID is not expired. <br> 3. Ensure the name on the ID matches your business registration details. |
+| "Document could not be read." | The uploaded document was unclear or an unsupported format. | 1. Upload a high-quality PDF or clear image (JPG/PNG). <br> 2. Ensure the file is not password protected. |
+
+### For Buyers: Onboarding
+Your onboarding is typically triggered when a Seller submits an invoice with your details. You will receive an email invitation to create an account to view and confirm the invoice.
+
+***
+
+## 5. Seller Journey (Step-by-Step)
+
+### 1. Complete Your Business Profile
+After verification, log in and ensure your business address, phone number, and—most importantly—your **bank account details** for disbursements are accurate.
+
+### 2. Upload an Invoice for Financing
+1.  From your dashboard, click **"Finance an Invoice."**
+2.  **Upload your invoice:** You can drag-and-drop a PDF or take a photo with your smartphone.
+3.  **Review extracted data:** Our AI (OCR) will read the invoice. Please check that all details (invoice number, amount, buyer name, due date) are correct.
+4.  Click **"Submit for Financing."**
+
+![Screen — Seller Invoice Upload](images/seller-invoice-upload.png "Review the auto-extracted data from your invoice")
+
+### 3. Understand Your Offer & Fees
+Once the AI validates the invoice and the Buyer confirms it, you will receive an instant financing offer.
+
+*   **Invoice Value:** $10,000
+*   **Advance Rate:** 80%
+*   **Advance Amount:** **$8,000** (sent to you now)
+*   **Financing Fee:** 3% ($300)
+*   **Amount Due at Repayment:** $10,000 (paid by your Buyer)
+*   **Settlement to You:** $1,700 ($10,000 - $8,000 advance - $300 fee)
+
+> **Note:** The financing fee is calculated on the total invoice value and is how {{CompanyName}} provides this service. The APR will vary based on the invoice's payment term.
+
+### 4. Accept & Receive Funds
+1.  Review the offer and the digital agreement carefully.
+2.  ** digitally sign** the agreement.
+3.  Once signed, the disbursement process begins automatically.
+4.  Funds are typically sent to your bank account **within 24 hours**. You will receive an email confirmation once the transfer is initiated.
+
+### 5. Manage Your Account
+Your dashboard shows all your submitted invoices, their status (**Pending**, **Funded**, **Repaid**), and your transaction history. You can export statements for your accounting.
+
+**Compliance & Best Practices:**
+*   Only submit valid, unpaid invoices for goods/services already delivered.
+*   Maintain clear communication with your Buyers about using {{ProductName}}.
+*   Ensure your Buyer's contact information is correct to avoid confirmation delays.
+
+***
+
+## 6. Buyer Journey (Step-by-Step)
+
+### 1. Create Your Profile & Confirm Invoices
+1.  You will receive an email when a Seller submits an invoice for you to confirm.
+2.  Click the link in the email to log in or create an account.
+3.  You will see the invoice details. Your job is to confirm that:
+    *   The invoice is valid.
+    *   The goods/services were received.
+    *   You agree to pay the amount on the stated due date.
+4.  Click **"Confirm Invoice."** This action unlocks financing for your Supplier.
+
+![Screen — Buyer Invoice Confirmation](images/buyer-invoice-confirmation.png "Confirm the invoice details are correct")
+
+### 2. Understand Your Repayment
+*   **Your payment terms do not change.** You still have until the original due date to pay.
+*   The only difference is **where** you send the payment. The invoice financing agreement will clearly state the bank account details for {{ProductName}}'s trust account.
+*   You will receive payment reminders as the due date approaches.
+
+### 3. Make a Payment
+On the invoice due date, make a payment for the full invoice amount to the bank account specified in the financing agreement you confirmed. You can typically pay via:
+*   **Bank Transfer**
+*   **Other {{RepaymentChannels}}**
+
+> **Warning:** It is critical that you pay {{ProductName}} directly, not your Supplier, for any financed invoice. Paying the Supplier directly will result in a duplicate payment obligation.
+
+### What Happens If a Payment is Missed?
+1.  **Grace Period:** You may have a short grace period (typically 1-5 business days).
+2.  **Reminders:** We will send escalating reminders via email and SMS.
+3.  **Late Fees:** After the grace period, late fees may be applied as per the agreed terms. Our {{LateFeePolicy}} outlines this in detail.
+4.  **Escalation:** Continued non-payment will lead to collections activity and may impact your ability to be a confirming buyer on the platform.
+
+***
+
+## 7. Loans: From Offer to Closure
+
+### Understanding Your Offer
+Your financing offer is a legally binding agreement. Key components are:
+*   **Principal:** The advance amount you receive.
+*   **Financing Fee:** The cost of the service.
+*   **APR (Annual Percentage Rate):** The annualized cost of the fee.
+*   **Repayment Date:** The original due date of the invoice.
+*   **Borrower Responsibilities:** Your obligation to ensure the Buyer pays.
+
+### Repayment & Closure
+*   You do not need to take any action for repayment. The Buyer is responsible for paying {{ProductName}} on the due date.
+*   Once {{ProductName}} receives the full payment from the Buyer, the transaction is automatically closed.
+*   The platform will calculate the final settlement (remaining balance minus fee) and send it to you if applicable. You can download a receipt and settlement statement from your dashboard.
+
+***
+
+## 8. Notifications & Messaging
+
+You will receive automated messages at key steps. You can manage preferences in your account settings.
+
+| Event | Channel | Recipient | Example Message |
+| :--- | :--- | :--- | :--- |
+| Invoice Submitted | Email | Buyer | "ABC Supplier has submitted Invoice #123 for $X for your confirmation." |
+| Financing Offer Ready | Email, SMS | Seller | "Good news! An offer of 80% is ready for Invoice #123. Log in to review." |
+| Payment Reminder (3 days before) | Email, SMS | Buyer | "Friendly reminder: Payment for Invoice #123 for $X is due on [Date]." |
+| Payment Received | Email, In-App | Seller | "We've received payment for Invoice #123. Your transaction is now settled." |
+
+***
+
+## 9. Security, Privacy & Data
+
+*   **Security:** We use bank-level encryption and strongly recommend you enable 2FA. Your session will timeout after 15 minutes of inactivity.
+*   **Privacy:** We use your data solely to provide this service and for fraud prevention. Read our full policy: {{PrivacyPolicyURL}}.
+*   **Your Rights:** You can request a copy of your data or request its deletion by following our {{DataDeletionProcess}}.
+
+***
+
+## 10. Support & Escalation
+
+*   **In-App Help:** Check the FAQ section in your dashboard for instant answers.
+*   **AI Chat Support:** Click the help icon in the bottom corner of the screen for 24/7 automated support.
+*   **Human Support:** For complex issues, our team is here to help.
+    *   **Email:** {{SupportEmail}}
+    *   **Phone:** {{SupportPhone}} (Available: {{SupportHours}})
+*   **Disputes:** If you need to dispute a transaction, contact us immediately at {{SupportEmail}} with evidence (e.g., proof of duplicate payment). We aim to acknowledge all disputes within {{DisputeSLA}}.
+
+***
+
+## 11. Regionalization & Compliance
+
+*   **Default Country:** {{DefaultCountry}}
+*   **Supported Countries:** {{SupportedCountries}}
+*   **Holidays:** Disbursements and repayment processing may be delayed on banking holidays in your region.
+
+***
+
+## 12. Accessibility & Inclusive UX
+
+We are committed to accessibility. Our platform supports:
+*   Keyboard navigation.
+*   Screen readers (with alt text for images).
+*   Dyslexia-friendly fonts and spacing (configurable in your profile).
+*   Language options.
+
+***
+
+## 13. Troubleshooting & FAQs
+
+### Frequently Asked Questions
+
+**For Sellers:**
+*   **Q: How long does verification take?**
+    *   **A:** With E-Trade and Fayda, verification is typically instant or completed within a few hours.
+*   **Q: What if my Buyer doesn't confirm the invoice?**
+    *   **A:** We will send them reminders. You can also contact your Buyer directly to prompt them. If they refuse, the invoice cannot be financed.
+*   **Q: Can I finance an invoice with a due date of 120 days?**
+    *   **A:** Yes, but the financing fee may be higher to reflect the longer term.
+
+**For Buyers:**
+*   **Q: Do my payment terms change?**
+    *   **A:** No. Your payment terms with your Supplier remain unchanged. You are simply confirming the validity of the invoice and agreeing to pay {{ProductName}} instead of your Supplier on the due date.
+*   **Q: What if I've already paid the Supplier?**
+    *   **A:** Contact us and your Supplier immediately. Do not confirm the invoice on our platform. If you confirm an invoice and then pay the Supplier, you will still be obligated to pay {{ProductName}}.
+
+### Common Problems & Fixes
+
+| Symptom | Likely Cause | Step-by-Step Fix |
+| :--- | :--- | :--- |
+| "I can't upload my document." | File is too large or in a wrong format. | 1. Ensure file is <10MB. <br> 2. Convert to a PDF or JPG/PNG. |
+| "I didn't receive the verification email." | It's in your spam folder, or the email was mistyped. | 1. Check your spam/junk folder. <br> 2. Double-check the email you used to sign up. |
+| "The OCR read my invoice number wrong." | The image was blurry or the font was unusual. | 1. You can manually correct any field before submitting. |
+
+***
+
+## 14. Appendices
+
+### Appendix A: Role-Based Checklists
+
+**Seller Onboarding Checklist:**
+- [ ] Gather business registration docs and TIN.
+- [ ] Have National ID ready.
+- [ ] Have a valid, unpaid invoice from a buyer.
+- [ ] Know your business bank account details.
+
+**Buyer Repayment Checklist:**
+- [ ] Upon confirmation, note the invoice due date.
+- [ ] Save the provided {{ProductName}} bank account details.
+- [ ] Schedule the payment in your system 2-3 days before the due date.
+- [ ] Upon paying, keep the bank transfer receipt as proof.
+
+### Appendix B: Error Codes & Messages
+*(This will be populated by the development team with specific system errors.)*
+
+### Appendix C: Sample Receipt Placeholder
+![Sample Receipt](images/sample-receipt.png "A sample settlement receipt showing invoice number, advance, fee, and final balance.")
+
+### Appendix D: Changelog
+
+| Version | Date | Changes |
+| :--- | :--- | :--- |
+| 1.0 | Oct 26, 2023 | Initial guide published. |
+| | | |
+
+***
+**Assumptions & Open Questions for Business Input:**
+
+1.  **Specifics of Fayda Integration:** The guide assumes a seamless, automated ID verification flow. The business needs to confirm the exact user steps and any fallback procedures if automatic verification fails.
+2.  **Exact E-Trade Data Points:** What specific business data is pulled from E-Trade? Is it just validation, or does it pre-fill the business name, address, etc.?
+3.  **Buyer Onboarding Depth:** The guide assumes a lightweight Buyer onboarding. Does the Buyer need to complete full KYC, or is invoice confirmation their primary role?
+4.  **Disbursement Provider:** The guide uses "Qena" as a placeholder. The actual bank transfer/ disbursement partner and their specific integration details need to be confirmed.
+5.  **Real Error Messages:** The troubleshooting table contains generic errors. The development team needs to provide a list of actual system error codes and messages.
+6.  **Late Fee Calculation:** The {{LateFeePolicy}} placeholder needs to be replaced with the actual policy (e.g., "2% per month on the overdue amount").
+7.  **Dispute SLA:** The {{DisputeSLA}} placeholder needs a concrete timeframe (e.g., "within 2 business days").
